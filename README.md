@@ -93,6 +93,15 @@
 <br>
 
 
+- <h3>Vaga Marcada</h3>
+<h4><a href="https://github.com/anapaulasanto/vaga-marcada">Clique para visitar o projeto</a></h4>
+<img src="vaga-marcada.jpg" alt="Tela inicial do Vaga Marcada" width= "400px">
+
+>Protótipo web para comparar estacionamentos e simular a reserva de vagas perto de um compromisso. [Testar a aplicação](https://vaga-marcada-piloto.pages.dev/).
+
+<br>
+
+
 <h2>💼 Tecnologias utilizadas</h2>
 <p>Para o desenvolvimento dessas aplicações foram utilizadas as seguintes tecnologias:</p>
 
